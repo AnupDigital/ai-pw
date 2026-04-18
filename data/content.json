@@ -1,0 +1,7 @@
+{
+ "services":[
+  {"title":"SEO Optimization","desc":"Improve visibility"},
+  {"title":"PWA Development","desc":"Installable websites"},
+  {"title":"Performance Audits","desc":"Core Web Vitals optimization"}
+ ]
+}
